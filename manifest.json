@@ -1,0 +1,24 @@
+{
+  "id": "evento-1",
+  "event_name": "Evento VoidCore",
+  "news": "¡Bienvenido! Dale a JUGAR para actualizar y entrar.",
+  "server": "ip.de.tu.servidor:25565",
+  "ram_mb": 4096,
+  "theme": {
+    "bg": "#0d0d0d",
+    "fg": "#ffffff",
+    "accent": "#7c3aed",
+    "logo_url": ""
+  },
+  "minecraft": {
+    "version": "1.21.4",
+    "loader": "fabric"
+  },
+  "mods": [],
+  "overrides": [],
+  "launcher": {
+    "version": "1.0.0",
+    "url": "",
+    "sha1": ""
+  }
+}
